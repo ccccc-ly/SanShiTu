@@ -1,0 +1,5 @@
+{
+  "name": "Character Turnaround Generator",
+  "description": "Create consistent character turnaround sheets (Front, Side, Back) using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
